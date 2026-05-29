@@ -12,10 +12,10 @@
 
 ### 🏷️ Team. Historycometrue
 
-| 김현수 | 황인규 | 나혜린 | 류지우 | 정준하 |
-|---|---|---|---|---|
-| <img src="https://github.com/user-attachments/assets/0df27cbd-71e2-457d-9905-56ee1afb3ddd" width="150" height="200" style="object-fit:cover;"> | <img src="https://github.com/user-attachments/assets/2aa07da0-b6ec-4492-b504-9fb629b25567" width="150" height="200" style="object-fit:cover;"> | <img src="https://github.com/user-attachments/assets/7600d13c-15f1-4328-88a9-4931f8731f18" width="150" height="200" style="object-fit:cover;"> | <img src="https://github.com/user-attachments/assets/1cfb7026-286a-4b34-981b-84aedad5f562" width="150" height="200" style="object-fit:cover;"> | <img src="https://github.com/user-attachments/assets/5994f887-d81f-46dd-a9ce-bc464cc0813f" width="150" height="200" style="object-fit:cover;"> |
-| [BarryKim34](https://github.com/BarryKim34) | [hwang-in-kyu](https://github.com/hwang-in-kyu) | [nngpfls](https://github.com/nngpfls) | [jia11234](https://github.com/jia11234) | [junhaj27-jpg](https://github.com/junhaj27-jpg) |
+| 김현수 | 황인규 | 나혜린 | 류지우 | 
+|---|---|---|---|
+| <img src="https://github.com/user-attachments/assets/0df27cbd-71e2-457d-9905-56ee1afb3ddd" width="150" height="200" style="object-fit:cover;"> | <img src="https://github.com/user-attachments/assets/2aa07da0-b6ec-4492-b504-9fb629b25567" width="150" height="200" style="object-fit:cover;"> | <img src="https://github.com/user-attachments/assets/7600d13c-15f1-4328-88a9-4931f8731f18" width="150" height="200" style="object-fit:cover;"> | <img src="https://github.com/user-attachments/assets/1cfb7026-286a-4b34-981b-84aedad5f562" width="150" height="200" style="object-fit:cover;"> |
+| [BarryKim34](https://github.com/BarryKim34) | [hwang-in-kyu](https://github.com/hwang-in-kyu) | [nngpfls](https://github.com/nngpfls) | [jia11234](https://github.com/jia11234) |
 
 ## 📖 2. 프로젝트 개요
 
@@ -307,4 +307,3 @@ Amazon RDS(MySQL)에 저장한다.
 - 류지우 : 이번 프로젝트를 통해 Django와 FastAPI를 활용하여 LLM 서비스 구현 전반을 경험할 수 있었고, 그 과정에서 서비스의 전체적인 흐름을 이해할 수 있었습니다. 다만, 개발 속도를 충분히 끌어올려 완성도를 더 높이지 못한 점은 아쉬움으로 남습니다.  
 - 김현수 : 로컬 환경에서 개발한 것을 AWS EC2환경에 올릴 때 생각보다 구조적으로 바꾸어야 하는게 많아서 힘들었다. 완성되었다고 생각했는데, 막상 배포하고 보니 오류가 많아서 크게 당황했었다. AWS S3 버킷도 이용하면서 최대한 실무에 가까운 시스템을 구축해보려고 했지만 실패했던 것이 아쉬움이 남는다.  
 - 황인규 : Django 구조에서는 AI 서버와 메시지를 주고받는 요청/응답 형식을 정의하였고, RunPod에서는 모델을 배포하여 실제 추론이 가능하도록 구성하였다. 이 과정을 통해 Django와 RunPod 간의 연결 구조와 데이터 흐름을 명확히 이해할 수 있었다. 또한 ERD 설계를 진행하며 변수(필드) 명의 통일성이 시스템 전반의 일관성과 유지보수에 중요한 요소임을 다시 한번 인식하게 되었다.  
-- 정준하 : 이미지 페이지와 시나리오 로직에서의 작은 수정이 전체 서비스 장애로 이어지는 문제를 겪으며, 의존성 관리와 안정적인 구조 설계의 중요성을 체감했고 이번 개발은 오류 디버깅의 연속이었다. 화면을 구성하면서오류가많았다  
